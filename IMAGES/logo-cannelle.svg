@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="logoBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1B5E73"/>
+      <stop offset="100%" stop-color="#0F3D52"/>
+    </radialGradient>
+    <radialGradient id="logoNazarOuter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2a4a82"/>
+      <stop offset="100%" stop-color="#15295a"/>
+    </radialGradient>
+    <radialGradient id="logoNazarMid" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a8d0e8"/>
+      <stop offset="100%" stop-color="#3a6da0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer dark teal disk -->
+  <circle cx="100" cy="100" r="98" fill="url(#logoBg)"/>
+
+  <!-- Outer gold rim -->
+  <circle cx="100" cy="100" r="96" fill="none" stroke="#D4A843" stroke-width="0.8" opacity="0.85"/>
+  <circle cx="100" cy="100" r="92" fill="none" stroke="#D4A843" stroke-width="0.4" opacity="0.6"/>
+
+  <!-- Outer ring of small decorative dots (16 dots) -->
+  <g fill="#D4A843" opacity="0.9">
+    <circle cx="100" cy="14" r="2.2"/>
+    <circle cx="133" cy="22.8" r="2.2"/>
+    <circle cx="161" cy="46" r="2.2"/>
+    <circle cx="178" cy="78" r="2.2"/>
+    <circle cx="186" cy="100" r="2.2"/>
+    <circle cx="178" cy="122" r="2.2"/>
+    <circle cx="161" cy="154" r="2.2"/>
+    <circle cx="133" cy="177.2" r="2.2"/>
+    <circle cx="100" cy="186" r="2.2"/>
+    <circle cx="67" cy="177.2" r="2.2"/>
+    <circle cx="39" cy="154" r="2.2"/>
+    <circle cx="22" cy="122" r="2.2"/>
+    <circle cx="14" cy="100" r="2.2"/>
+    <circle cx="22" cy="78" r="2.2"/>
+    <circle cx="39" cy="46" r="2.2"/>
+    <circle cx="67" cy="22.8" r="2.2"/>
+  </g>
+
+  <!-- Decorative band with alternating ornament dots -->
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#D4A843" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- Middle nazar pattern ring (8 small nazars) -->
+  <g>
+    <g transform="translate(100,30)">
+      <circle r="6.5" fill="#15295a"/>
+      <circle r="4.5" fill="#fafaf2"/>
+      <circle r="2.8" fill="#3a6da0"/>
+      <circle r="1.2" fill="#0a1428"/>
+    </g>
+    <g transform="translate(149.5,50.5)">
+      <circle r="6.5" fill="#15295a"/>
+      <circle r="4.5" fill="#fafaf2"/>
+      <circle r="2.8" fill="#3a6da0"/>
+      <circle r="1.2" fill="#0a1428"/>
+    </g>
+    <g transform="translate(170,100)">
+      <circle r="6.5" fill="#15295a"/>
+      <circle r="4.5" fill="#fafaf2"/>
+      <circle r="2.8" fill="#3a6da0"/>
+      <circle r="1.2" fill="#0a1428"/>
+    </g>
+    <g transform="translate(149.5,149.5)">
+      <circle r="6.5" fill="#15295a"/>
+      <circle r="4.5" fill="#fafaf2"/>
+      <circle r="2.8" fill="#3a6da0"/>
+      <circle r="1.2" fill="#0a1428"/>
+    </g>
+    <g transform="translate(100,170)">
+      <circle r="6.5" fill="#15295a"/>
+      <circle r="4.5" fill="#fafaf2"/>
+      <circle r="2.8" fill="#3a6da0"/>
+      <circle r="1.2" fill="#0a1428"/>
+    </g>
+    <g transform="translate(50.5,149.5)">
+      <circle r="6.5" fill="#15295a"/>
+      <circle r="4.5" fill="#fafaf2"/>
+      <circle r="2.8" fill="#3a6da0"/>
+      <circle r="1.2" fill="#0a1428"/>
+    </g>
+    <g transform="translate(30,100)">
+      <circle r="6.5" fill="#15295a"/>
+      <circle r="4.5" fill="#fafaf2"/>
+      <circle r="2.8" fill="#3a6da0"/>
+      <circle r="1.2" fill="#0a1428"/>
+    </g>
+    <g transform="translate(50.5,50.5)">
+      <circle r="6.5" fill="#15295a"/>
+      <circle r="4.5" fill="#fafaf2"/>
+      <circle r="2.8" fill="#3a6da0"/>
+      <circle r="1.2" fill="#0a1428"/>
+    </g>
+  </g>
+
+  <!-- Inner ring -->
+  <circle cx="100" cy="100" r="55" fill="none" stroke="#D4A843" stroke-width="0.5" opacity="0.65"/>
+  <circle cx="100" cy="100" r="51" fill="none" stroke="#D4A843" stroke-width="0.3" opacity="0.45"/>
+
+  <!-- Central white field -->
+  <circle cx="100" cy="100" r="46" fill="#FAFAF2"/>
+
+  <!-- Small inner dots ring -->
+  <g fill="#D4A843" opacity="0.7">
+    <circle cx="100" cy="62" r="1.2"/>
+    <circle cx="126.85" cy="73.15" r="1.2"/>
+    <circle cx="138" cy="100" r="1.2"/>
+    <circle cx="126.85" cy="126.85" r="1.2"/>
+    <circle cx="100" cy="138" r="1.2"/>
+    <circle cx="73.15" cy="126.85" r="1.2"/>
+    <circle cx="62" cy="100" r="1.2"/>
+    <circle cx="73.15" cy="73.15" r="1.2"/>
+  </g>
+
+  <!-- Central nazar -->
+  <circle cx="100" cy="100" r="26" fill="url(#logoNazarOuter)"/>
+  <circle cx="100" cy="100" r="20" fill="#FAFAF2"/>
+  <circle cx="100" cy="100" r="13" fill="url(#logoNazarMid)"/>
+  <circle cx="100" cy="100" r="5.5" fill="#0a1428"/>
+  <circle cx="97.5" cy="97.5" r="1.5" fill="#ffffff" opacity="0.7"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="nazarOuter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2a4a82"/>
+      <stop offset="100%" stop-color="#15295a"/>
+    </radialGradient>
+    <radialGradient id="nazarMid" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a8d0e8"/>
+      <stop offset="60%" stop-color="#5a8fc0"/>
+      <stop offset="100%" stop-color="#3a6da0"/>
+    </radialGradient>
+    <radialGradient id="nazarInner" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a2848"/>
+      <stop offset="100%" stop-color="#0a1428"/>
+    </radialGradient>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="url(#nazarOuter)"/>
+  <circle cx="50" cy="50" r="34" fill="#fafaf2"/>
+  <circle cx="50" cy="50" r="22" fill="url(#nazarMid)"/>
+  <circle cx="50" cy="50" r="9" fill="url(#nazarInner)"/>
+  <circle cx="46" cy="46" r="2.5" fill="#ffffff" opacity="0.7"/>
+</svg>
